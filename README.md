@@ -17,6 +17,7 @@
   <a href="https://github.com/soleroa/alquilAI"><img src="./assets/alquilai.svg" width="100%" alt="AlquilAI — RAG over Argentine rental law" /></a>
   <a href="https://github.com/soleroa/legisbot"><img src="./assets/legisbot.svg" width="100%" alt="LegisBot — Santa Fe legislative chatbot" /></a>
   <a href="https://github.com/soleroa/llm-chat-cli"><img src="./assets/llm-chat-cli.svg" width="100%" alt="llm-chat-cli — multi-provider LLM chat CLI" /></a>
+  <a href="https://github.com/soleroa/itinera"><img src="./assets/itinera.svg" width="100%" alt="Itinera — budget-aware trip planner with day-by-day itineraries" /></a>
 </p>
 
 <p align="center">
